@@ -23,7 +23,7 @@ I learn by building: I take a real question, find the data, and work it through 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 #### Currently learning
-Data pipelines · Power BI · stronger Python & algorithms · German 🇩🇪
+Data pipelines · Power BI · stronger Python & algorithms
 
 ---
 
