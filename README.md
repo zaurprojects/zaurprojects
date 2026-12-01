@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Zaur Khosrovov, Junior Data Engineer in Baku">
+</p>
+
 ### A data engineer welcomes you here!
 
 Computer Engineering graduate from Baku, working toward **Data Engineering**.
