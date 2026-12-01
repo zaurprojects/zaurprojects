@@ -8,6 +8,6 @@ I am a junior data engineer based in Baku. I build data pipelines that collect, 
 
 I work mainly with Python and SQL, and I care about clean, tested and well-documented code. You can find my work in the repositories below.
 
-`Python` `SQL` `PostgreSQL` `Pandas` `Git` `AWS`
+<img src="./assets/stack.svg" width="100%" alt="Tools: Python, SQL, Pandas, NumPy, Apache Airflow, dbt, Apache Spark, Kafka, Docker, PostgreSQL, MySQL, AWS, Power BI, Excel, scikit-learn, Git">
 
 [Website](https://zaurprojects.github.io) · [LinkedIn](https://www.linkedin.com/in/zaurkhosrovov)
